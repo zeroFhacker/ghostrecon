@@ -1,0 +1,16 @@
+# GhostRecon Configuration
+# Copy this file to config.yaml and fill in your API keys.
+# All keys below have a free tier — no paid plan required.
+
+# Shodan — https://shodan.io/register (free account)
+shodan_api_key: ""
+
+# Have I Been Pwned — https://haveibeenpwned.com/API/Key (~$3.50/mo)
+hibp_api_key: ""
+
+# SecurityTrails — https://securitytrails.com (free tier available)
+securitytrails_api_key: ""
+
+# Request settings
+request_timeout: 30
+max_concurrent_requests: 5

@@ -1,0 +1,6 @@
+aiohttp>=3.9.0
+click>=8.1.7
+dnspython>=2.4.2
+pyyaml>=6.0.1
+rich>=13.7.0
+shodan>=1.31.0
